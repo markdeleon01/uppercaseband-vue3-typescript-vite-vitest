@@ -12,7 +12,7 @@ export const useDiscographyStore = defineStore('discography', {
     /* c8 ignore start */
     async fetchReleases() {
       const response = await DiscographyService.getReleases()
-      this.releases = response.data
+      this.releases = await response.data
     }
     /* c8 ignore stop */
   }

@@ -25,7 +25,7 @@ export const useMembersStore = defineStore(
       async fetchMembers() {
         //call the API to retrieve the members
         const response = await MemberService.getMembers()
-        this.members = response.data
+        this.members = await response.data
       }
       /* c8 ignore stop */
     } //state as the data of the store, getters as the computed properties of the store, and actions as the methods
