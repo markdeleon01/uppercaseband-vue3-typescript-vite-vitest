@@ -12,7 +12,7 @@ export const useEventsStore = defineStore('events', {
     /* c8 ignore start */
     async fetchEvents() {
       const response = await EventService.getEvents()
-      this.events = response.data
+      this.events = await response.data
     }
     /* c8 ignore stop */
   }
